@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "CLM for DeepSeek Harness",
+    "zh": "CLM 后台压缩插件"
+  },
+  "description": {
+    "en": "Community index for the CLM coding preset.",
+    "zh": "由插件作者维护，提供 CLM 编程会话预设。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-clm",
+      "title": {
+        "en": "CLM background compaction",
+        "zh": "CLM 后台压缩"
+      },
+      "description": {
+        "en": "Summarize older messages in the background while the conversation continues. Keep recent turns and tool-call pairs intact.",
+        "zh": "在长会话接近压缩阈值时，提前在后台生成摘要。保留近期对话和成对的工具调用与结果。"
+      },
+      "author": "xiehanlong834-gif",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIzMCIgZmlsbD0iIzEwMmY0NSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI4Ij4KICAgIDxwYXRoIGQ9Ik0yOCAzMmg3Mk0yOCA0OWg0N00yOCA2NmgyNiIgc3Ryb2tlPSIjYTBlZmRiIi8+CiAgICA8cGF0aCBkPSJNMjggOTBoNTJtLTEyLTEyIDEyIDEyLTEyIDEyIiBzdHJva2U9IiNmZmYiLz4KICAgIDxwYXRoIGQ9Ik05NiA0OHYxN2wtOS05bTkgOSA5LTkiIHN0cm9rZT0iI2EwZWZkYiIvPgogIDwvZz4KPC9zdmc+Cg==",
+      "homepage": "https://github.com/xiehanlong834-gif/dsh-plugin-clm#readme",
+      "repository": {
+        "url": "https://github.com/xiehanlong834-gif/dsh-plugin-clm"
+      },
+      "versions": [
+        {
+          "version": "0.1.0-beta.1",
+          "publishTimestamp": 1797577506,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xiehanlong834-gif/dsh-plugin-clm",
+            "commit": "cc121833d86742a2181b7610ebc5488198d92437"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.1 || 0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
