@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "0.1.0-beta.2",
+          "publishTimestamp": 1797580269,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xiehanlong834-gif/dsh-plugin-clm",
+            "commit": "7304819b0841b0a9b9807ae0770e74e884468ca4"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4"
+          }
+        },
+        {
           "version": "0.1.0-beta.1",
           "publishTimestamp": 1797577506,
           "source": {
