@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-clm",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "Background context compaction for long conversations in DeepSeek Harness",
   "license": "MIT",
   "author": "xiehanlong834-gif",
@@ -44,7 +44,7 @@
   },
   "engines": {
     "node": ">=24",
-    "dsh": "0.2.2-rc.1 || 0.3.0-rc.3"
+    "dsh": "0.2.2-rc.1 || 0.3.0-rc.3 || 0.3.0-rc.4"
   },
   "scripts": {
     "test": "node --import ./installed.mjs --test integration.test.js"

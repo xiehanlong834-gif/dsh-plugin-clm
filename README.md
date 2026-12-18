@@ -6,12 +6,12 @@
 
 ## Try the beta
 
-Tested with DSH **0.2.2-rc.1** and **0.3.0-rc.3** on Windows. Use the Node.js version required by your DSH release. Install by either route below. Git installations need access to GitHub.
+Tested on Windows with DSH **0.2.2-rc.1**, **0.3.0-rc.3** and Desktop **0.3.0-rc.4**. Use the Node.js version required by your DSH release. Install by either route below. Git installations need access to GitHub.
 
-**Add directly.** In DSH Web, open **Plugins → Add plugin** and paste the tagged Git source.
+**Add directly.** In DSH Desktop or Web, open **Plugins → Add plugin** and paste the tagged Git source.
 
 ```text
-git+https://github.com/xiehanlong834-gif/dsh-plugin-clm.git#v0.1.0-beta.1
+git+https://github.com/xiehanlong834-gif/dsh-plugin-clm.git#v0.1.0-beta.2
 ```
 
 **Browse in Discover.** Enable **Custom plugin indexes** under experimental plugins, then open **Discover → Add index source** and paste this [community index](https://raw.githubusercontent.com/xiehanlong834-gif/dsh-plugin-clm/main/market/index.json).

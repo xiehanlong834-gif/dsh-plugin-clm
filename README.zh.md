@@ -6,12 +6,12 @@
 
 ## 安装测试版
 
-已在 Windows 上测试 DSH **0.2.2-rc.1** 和 **0.3.0-rc.3**。请使用对应 DSH 版本要求的 Node.js。以下两种方式任选其一，安装时需能访问 GitHub。
+已在 Windows 上测试 DSH **0.2.2-rc.1**、**0.3.0-rc.3** 和桌面版 **0.3.0-rc.4**。请使用对应 DSH 版本要求的 Node.js。以下两种方式任选其一，安装时需能访问 GitHub。
 
-**直接添加插件**　在 DSH Web 打开「插件 → 添加插件」，粘贴固定版本的 Git 地址。
+**直接添加插件**　在 DSH 桌面版或 Web 版打开「插件 → 添加插件」，粘贴固定版本的 Git 地址。
 
 ```text
-git+https://github.com/xiehanlong834-gif/dsh-plugin-clm.git#v0.1.0-beta.1
+git+https://github.com/xiehanlong834-gif/dsh-plugin-clm.git#v0.1.0-beta.2
 ```
 
 **通过「发现」安装**　在「插件 → 实验性插件」开启「自定义插件索引」，进入「发现 → 添加索引源」，粘贴以下地址。
