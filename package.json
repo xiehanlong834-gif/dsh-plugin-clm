@@ -1,0 +1,56 @@
+{
+  "name": "dsh-plugin-clm",
+  "version": "0.1.0-beta.1",
+  "description": "Background context compaction for long conversations in DeepSeek Harness",
+  "license": "MIT",
+  "author": "xiehanlong834-gif",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiehanlong834-gif/dsh-plugin-clm.git"
+  },
+  "homepage": "https://github.com/xiehanlong834-gif/dsh-plugin-clm#readme",
+  "bugs": {
+    "url": "https://github.com/xiehanlong834-gif/dsh-plugin-clm/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "context",
+    "compaction",
+    "clm"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": "0.2.2-rc.1 || 0.3.0-rc.3"
+  },
+  "scripts": {
+    "test": "node --import ./installed.mjs --test integration.test.js"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

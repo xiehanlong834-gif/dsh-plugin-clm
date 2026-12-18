@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CLM 后台压缩",
+    "description": "添加 CLM 会话预设。在后台整理较早的消息，保留近期对话，减少等待摘要的时间。",
+    "detail": "README.zh.md"
+  }
+}

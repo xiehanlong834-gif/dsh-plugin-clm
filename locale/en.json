@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CLM background compaction",
+    "description": "Add the CLM preset. Summarize earlier messages while the conversation continues and keep recent turns intact."
+  }
+}
